@@ -1,0 +1,14 @@
+[
+  { "term": "java tutorial", "weight": 50 },
+  { "term": "javascript array", "weight": 40 },
+  { "term": "javascript promise", "weight": 35 },
+  { "term": "json parser", "weight": 30 },
+  { "term": "java stream api", "weight": 28 },
+  { "term": "jupyter notebook", "weight": 25 },
+  { "term": "jwt authentication", "weight": 45 },
+  { "term": "junit 5", "weight": 20 },
+  { "term": "spring boot starter", "weight": 55 },
+  { "term": "sql join", "weight": 33 },
+  { "term": "search engine", "weight": 22 },
+  { "term": "typeahead suggestion", "weight": 18 }
+]
